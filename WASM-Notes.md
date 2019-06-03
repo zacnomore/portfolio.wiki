@@ -1,0 +1,3 @@
+Things are very touch and go with WASM imports right now. That combined with Gridsome being in progress.....
+
+Currently the 'wasm-getting-started' branch will /sometimes/ run depending on how hard and often you kick it as well as the current windspeed and direction. I'll try and muddle through it for a bit but I may just have to wait for better support. 
